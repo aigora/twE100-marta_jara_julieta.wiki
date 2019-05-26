@@ -1,4 +1,7 @@
 Trabajo hecho por:
+Marta Vinagre Teba 54333
+Julieta Guerrero Villa 54657
+Jara Velez Gamo 54900
 
 TU AGENDA PERSONAL
 Tu agenda personal  permite guardar las tareas pendientes así como los contactos más importantes para el día a día. Además es una manera rápida, fácil y segura de tener toda la información necesaria a tu alcance en todo momento.
